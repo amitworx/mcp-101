@@ -1,0 +1,5 @@
+Extensions: ['io.modelcontextprotocol/ui']
+track_order comes with a page: ui://orders/progress.html
+Type: text/html;profile=mcp-app
+Data: {'number': '1042', 'status': 'on its way', 'step': 2}
+Text: {"number":"1042","status":"on its way","step":2}

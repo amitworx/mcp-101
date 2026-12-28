@@ -1,0 +1,10 @@
+{
+  "core": null,
+  "phpVersion": "8.3",
+  "plugins": [
+    "https://downloads.wordpress.org/plugin/woocommerce.zip",
+    "https://downloads.wordpress.org/plugin/mcp-adapter.zip",
+    "./chai-assistant"
+  ],
+  "mappings": { "seed-shop.php": "./seed-shop.php" }
+}

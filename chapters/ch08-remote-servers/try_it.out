@@ -1,0 +1,7 @@
+Got a basket id with 22 characters
+Added 2 x masala chai.
+--- a new connection ---
+Added 1 x sencha.
+In the basket: 2 x masala chai, 1 x sencha. Total: ₹800.
+Error executing tool view_basket: No basket has that id. Call create_basket to start a new one.
+Tool list may be reused for 300 seconds, public

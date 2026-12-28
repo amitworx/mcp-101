@@ -1,0 +1,6 @@
+Template: shop://policies/{name}
+Policy: Unopened tea can be returned within 14 days of delivery.
+Prompt: Look up order 1042. Then write a warm reply to the customer. Say what the status is, apologise once, and don't promise a delivery date.
+Tool: Error executing tool cancel_order: Order 1043 is delivered, so it can't be cancelled.
+The server asks: Cancel order 1042 for Asha (₹960)?
+Tool: Order 1042 is cancelled.

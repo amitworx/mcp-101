@@ -1,0 +1,109 @@
+--- server/discover
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "cacheScope": "private",
+    "capabilities": {
+      "prompts": {
+        "listChanged": true
+      },
+      "resources": {
+        "listChanged": true,
+        "subscribe": true
+      },
+      "tools": {
+        "listChanged": true
+      }
+    },
+    "resultType": "complete",
+    "supportedVersions": [
+      "2026-07-28"
+    ],
+    "ttlMs": 0,
+    "_meta": {
+      "io.modelcontextprotocol/serverInfo": {
+        "name": "Chai & Co.",
+        "version": "1.0.0"
+      }
+    }
+  }
+}
+--- tools/list
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "cacheScope": "private",
+    "resultType": "complete",
+    "tools": [
+      {
+        "description": "Look up the status of one Chai & Co. order.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "order_number": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "order_number"
+          ]
+        },
+        "name": "order_status",
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "type": "object"
+        }
+      }
+    ],
+    "ttlMs": 0,
+    "_meta": {
+      "io.modelcontextprotocol/serverInfo": {
+        "name": "Chai & Co.",
+        "version": "1.0.0"
+      }
+    }
+  }
+}
+--- tools/call
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "content": [
+      {
+        "text": "Order 1042: packed, leaves tomorrow.",
+        "type": "text"
+      }
+    ],
+    "isError": false,
+    "resultType": "complete",
+    "structuredContent": {
+      "result": "Order 1042: packed, leaves tomorrow."
+    },
+    "_meta": {
+      "io.modelcontextprotocol/serverInfo": {
+        "name": "Chai & Co.",
+        "version": "1.0.0"
+      }
+    }
+  }
+}
+--- an unknown method
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "error": {
+    "code": -32601,
+    "message": "Method not found",
+    "data": "tea/brew"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "teas": [
+    {
+      "sku": "TUL-100",
+      "name": "Tulsi Calm",
+      "price_inr": 240,
+      "available": true
+    }
+  ],
+  "total_matches": 1
+}
+False | Tulsi Calm: 17 packs in stock.
+True | Error executing tool check_stock: No tea has the SKU XYZ-999. Call search_teas to find the right one.
+True | limit   Input should be less than or equal to 20 [type=less_than_equal]

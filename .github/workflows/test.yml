@@ -17,4 +17,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: uv sync --locked
+      - run: composer install --no-interaction --no-progress
+        working-directory: chapters/ch12-php-servers
       - run: uv run pytest -q

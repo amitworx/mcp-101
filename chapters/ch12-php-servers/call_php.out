@@ -1,0 +1,5 @@
+Connected to Chai & Co. (PHP) using MCP 2026-07-28
+- order_status: Look up the status of one Chai & Co. order.
+False | Order 1042: packed, leaves tomorrow.
+True | No order found with number 9999. Check it with the customer.
+Policy: Unopened tea can be returned within 14 days of delivery.

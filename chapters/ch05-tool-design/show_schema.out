@@ -1,0 +1,53 @@
+before: {
+  "type": "object",
+  "properties": {
+    "t": {
+      "type": "string"
+    },
+    "q": {
+      "type": "string"
+    },
+    "n": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "t",
+    "q",
+    "n"
+  ]
+}
+after: {
+  "type": "object",
+  "properties": {
+    "text": {
+      "default": "",
+      "description": "Part of a tea's name. Leave empty to match every tea.",
+      "type": "string"
+    },
+    "caffeine": {
+      "anyOf": [
+        {
+          "enum": [
+            "none",
+            "low",
+            "high"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Only teas with this caffeine level."
+    },
+    "limit": {
+      "default": 5,
+      "description": "The most teas to return.",
+      "maximum": 20,
+      "minimum": 1,
+      "type": "integer"
+    }
+  }
+}

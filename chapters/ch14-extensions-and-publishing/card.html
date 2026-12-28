@@ -1,0 +1,34 @@
+<!doctype html>
+<title>Order progress</title>
+<style>
+  body { font: 16px system-ui; margin: 1rem; }
+  progress { width: 100%; height: 1.5rem; }
+</style>
+<p id="text">Loading…</p>
+<progress id="bar" max="3" value="0"></progress>
+<script>
+  const send = (message) => parent.postMessage({ jsonrpc: "2.0", ...message }, "*");
+
+  addEventListener("message", (event) => {
+    if (event.source !== parent) return;
+    const message = event.data;
+    if (message.id === 1 && message.result) {
+      send({ method: "ui/notifications/initialized" });
+    }
+    if (message.method === "ui/notifications/tool-result") {
+      const order = message.params.structuredContent;
+      document.getElementById("text").textContent = `Order ${order.number}: ${order.status}`;
+      document.getElementById("bar").value = order.step;
+    }
+  });
+
+  send({
+    id: 1,
+    method: "ui/initialize",
+    params: {
+      appInfo: { name: "order-progress", version: "1.0.0" },
+      appCapabilities: {},
+      protocolVersion: "2026-01-26",
+    },
+  });
+</script>

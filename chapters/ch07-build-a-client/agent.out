@@ -1,0 +1,6 @@
+Customer: Where is order 1042, and could I order more of the same tea?
+  model asks for order_status({'order_number': '1042'})
+  server answers: Order 1042: packed, leaves tomorrow. Tea: masala chai.
+  model asks for check_stock({'tea': 'masala chai'})
+  server answers: masala chai: 40 packs left.
+Assistant: Order 1042 leaves tomorrow, and yes, we have 40 more packs of masala chai.

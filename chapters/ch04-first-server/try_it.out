@@ -1,0 +1,3 @@
+Tools: ['order_status']
+False | Order 1042: packed, leaves tomorrow.
+True | Error executing tool order_status: No order found with number 9999. Check it with the customer.

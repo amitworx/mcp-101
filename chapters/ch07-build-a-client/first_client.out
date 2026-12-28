@@ -1,0 +1,5 @@
+Connected to Chai & Co. using MCP 2026-07-28
+- order_status: Look up the status of one order, and which tea is in it.
+- check_stock: Say how many packs of one tea are left.
+Answer: Order 1042: packed, leaves tomorrow. Tea: masala chai.
+Problem: Error executing tool order_status: No order found with number 9999.

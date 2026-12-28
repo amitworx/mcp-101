@@ -7,3 +7,7 @@ vendor/
 .env
 .DS_Store
 Thumbs.db
+
+# Chapter 8 creates this when you run it
+baskets.db
+dev-key.pem

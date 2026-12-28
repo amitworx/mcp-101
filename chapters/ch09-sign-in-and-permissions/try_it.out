@@ -1,0 +1,5 @@
+No token: 401
+Bearer resource_metadata="http://127.0.0.1:8000/.well-known/oauth-protected-resource/mcp", scope="orders:read orders:cancel"
+asha, order_status 1042: Order 1042: packed, leaves tomorrow.
+ravi, order_status 1042: Error executing tool order_status: You have no order with number 1042.
+asha, cancel_order 1042: Error executing tool cancel_order: This app wasn't given permission to cancel orders.

@@ -1,0 +1,7 @@
+With approval:
+  asking the person: Cancel order 1042?
+  stopped: the person said no
+  order 1042 is packed
+Without approval:
+  Order 1042 is cancelled.
+  order 1042 is cancelled

@@ -1,0 +1,17 @@
+<!doctype html>
+<title>Preview card.html without an AI app</title>
+<!-- Plays the part of the host. Serve this folder (python -m http.server) and open preview.html -->
+<iframe id="app" src="card.html" sandbox="allow-scripts" width="420" height="160"></iframe>
+<script>
+  const app = document.getElementById("app");
+  const send = (message) => app.contentWindow.postMessage({ jsonrpc: "2.0", ...message }, "*");
+  addEventListener("message", (event) => {
+    if (event.source !== app.contentWindow) return;
+    if (event.data.method === "ui/initialize") {
+      send({ id: event.data.id, result: { protocolVersion: "2026-01-26", hostCapabilities: {}, hostInfo: { name: "preview", version: "1.0.0" }, hostContext: {} } });
+    }
+    if (event.data.method === "ui/notifications/initialized") {
+      send({ method: "ui/notifications/tool-result", params: { content: [], structuredContent: { number: "1042", status: "on its way", step: 2 } } });
+    }
+  });
+</script>

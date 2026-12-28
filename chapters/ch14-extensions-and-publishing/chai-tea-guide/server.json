@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YOUR-USERNAME/chai-tea-guide",
+  "title": "Chai & Co. tea guide",
+  "description": "Says how to brew masala chai, sencha and chamomile.",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "chai-tea-guide",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
